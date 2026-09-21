@@ -38,6 +38,15 @@
       },
       {
         "id": 5,
+        "title": "Machine Learning with Python",
+        "issuer": "freeCodeCamp",
+        "icon": "fab fa-robot",
+        "color": "#FF6F61",
+        "year": "2026",
+        "url": "https://www.freecodecamp.org/certification/soufzeka19371020/machine-learning-with-python-v7"
+      },
+      {
+        "id": 6,
         "title": "Relational Databases",
         "issuer": "freeCodeCamp",
         "icon": "fas fa-database",
@@ -46,7 +55,7 @@
         "url": "https://www.freecodecamp.org/certification/soufzeka19371020/relational-database-v8"
       },
       {
-        "id": 6,
+        "id": 7,
         "title": "Python for Data Science, AI & Dev",
         "issuer": "Coursera (IBM)",
         "icon": "fab fa-python",
@@ -55,13 +64,31 @@
         "url": "https://coursera.org/share/b3927893b6be7c9f515ac4655e439c9b"
       },
       {
-        "id": 7,
+        "id": 8,
         "title": "Getting Started with Git & GitHub",
         "issuer": "Coursera (IBM)",
         "icon": "fab fa-git-alt",
         "color": "#F05032",
         "year": "2025",
         "url": "https://coursera.org/share/b3927893b6be7c9f515ac4655e439c9b"
+      },
+      {
+        "id": 9,
+        "title": "Intro to Containers w / Docker, Kubernetes & OpenShift (Inprogress)",
+        "issuer": "Coursera (IBM)",
+        "icon": "fab fa-docker",
+        "color": "#2496ED",
+        "year": "2026",
+        "url": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift/home/welcome"
+      },
+      {
+        "id": 10,
+        "title": "Java Spring, Spring Boot & Spring AI GenAI (Inprogress)",
+        "issuer": "Udemy",
+        "icon": "fab fa-java",
+        "color": "#007396",
+        "year": "2026",
+        "url": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift/home/welcome"
       }
     ]
 }
