@@ -61,7 +61,7 @@
         "icon": "fab fa-python",
         "color": "#054ADA",
         "year": "2026",
-        "url": "https://coursera.org/share/b3927893b6be7c9f515ac4655e439c9b"
+        "url": "https://coursera.org/share/ffc36638fcf661dcc4752f072fb4b2a6"
       },
       {
         "id": 8,
@@ -74,12 +74,12 @@
       },
       {
         "id": 9,
-        "title": "Intro to Containers w / Docker, Kubernetes & OpenShift (Inprogress)",
+        "title": "Intro to Containers w / Docker, Kubernetes & OpenShift",
         "issuer": "Coursera (IBM)",
         "icon": "fab fa-docker",
         "color": "#2496ED",
         "year": "2026",
-        "url": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift/home/welcome"
+        "url": "https://coursera.org/share/4310a6c365f8f7b428322c7f86605965"
       },
       {
         "id": 10,
