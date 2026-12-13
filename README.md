@@ -1,202 +1,87 @@
+# Soufiane Zekaoui
+
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=043382&height=200&section=header&text=Soufiane%20Zekaoui&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Information%20Systems%20Engineer&descAlignY=58&descSize=18&descColor=ffc107&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=043382&height=180&section=header&text=Soufiane%20Zekaoui&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full-Stack%20Development%20%7C%20AI&descAlignY=60&descSize=16&descColor=ffc107" width="100%"/>
 
-<br/>
+**Final-Year Engineering Student | ENSA Khouribga, Morocco**
 
-<!-- BADGES ROW -->
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-Live-043382?style=for-the-badge&logoColor=white)](https://soufianezekaoui.github.io/my_soufianeze_portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soufiane-zekaoui-445b1b352/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soufianezekaoui)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soufiane.zekaoui@gmail.com)
+Management & Governance of Information Systems
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-043382?style=for-the-badge&logo=googlechrome&logoColor=white)](https://soufianezekaoui.github.io/my_soufianeze_portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soufiane-zekaoui-445b1b352/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soufianezekaoui)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soufiane.zekaoui@gmail.com)
 
-> **⚡ Available for End-of-Year Internship · Software Dev / Information Systems · From June 2026**
+**Open to PFE Opportunities · Software Engineering / Full-Stack Development · February 2027**
 
 </div>
 
 ---
 
-## 🧑‍💻 About This Portfolio
+### About Me
 
-This is my **personal portfolio website** — designed and built entirely from scratch using vanilla HTML, CSS, and JavaScript. It showcases my projects, experience, skills, and certifications as a **2nd-year Software & Information Systems Engineering student** at ENSA Khouribga, Morocco.
+Engineering student passionate about **software engineering, full-stack development, and Artificial Intelligence**. I enjoy designing maintainable applications, building backend systems, and exploring modern architectures, particularly RAG and AI-powered solutions.
 
-The portfolio is designed to reflect who I actually am as a developer: clean architecture, real projects, no filler.
+Currently focused on strengthening my engineering skills through practical projects and continuous learning.
 
----
+### Tech Stack
 
-## ✨ Features
+- **Languages:** Java, Python, JavaScript, TypeScript, SQL
+- **Frontend:** React, Angular, HTML, CSS, Tailwind CSS
+- **Backend:** Spring Boot, Django REST Framework, FastAPI, Flask
+- **Databases:** MySQL, PostgreSQL, ChromaDB
+- **AI & Data:** LangChain, RAG, Pandas, NumPy, Scikit-learn, TensorFlow
+- **Tools:** Git, GitHub, Docker, Maven, AWS
 
-| Feature                       | Description                                                              |
-|-------------------------------|--------------------------------------------------------------------------|
-| 🎨 **Custom Design**          | Fully handcrafted UI — no templates, built with Bootstrap 5 + custom CSS |
-| ⌨️ **Typing Effect**          | Animated role cycling in the hero section                                |
-| 🗂️ **Project Filter**         | Filter projects by category (Full Stack, Frontend, Data & ML, Backend)   |
-| 🎞️ **Infinite Cert Carousel** | Auto-scrolling certifications loaded from a JSON file                    |
-| 📬 **Contact Form**           | Fully functional with EmailJS integration                                |
-| 📄 **Resume Download**        | One-click PDF download in English & French                               |
-| 🌀 **Scroll Animations**      | IntersectionObserver-powered reveal effects                              |
-| 📱 **Fully Responsive**        | Mobile-first, tested on all screen sizes                                 |
-| 🔝 **Scroll to Top**          | Smooth animated button                                                   |
-| ⚡ **Zero Frameworks**        | Pure HTML/CSS/JS — fast, lightweight, no build step                      |
+### Featured Projects
 
----
+| Project | Description | Technologies |
+|---|---|---|
+| [AERIS](https://github.com/soufianezekaoui/aeris-aviation-ai) | Aviation intelligence assistant powered by a traceable RAG pipeline. | Python, FastAPI, React, ChromaDB, LangChain |
+| [Rachida Naïve Art World](https://github.com/soufianezekaoui/rachida-naive-art-world) | Full-stack artist portfolio and artwork management platform. | Angular, Spring Boot, MySQL, Tailwind |
+| [SyndicoApp](https://github.com/msabr/Syndico-app) | Condominium management platform with integrated chatbot. | Spring Boot, MySQL, Thymeleaf |
+| [ML Projects Collection](https://github.com/soufianezekaoui/fCC-ml-projects-RPS-SMS-HealthCosts-BookReco) | Machine learning projects covering classification, regression, NLP, and computer vision. | Python, TensorFlow, Scikit-learn |
+| [Data Analysis with Python](https://github.com/soufianezekaoui/fCC-data-analysis-projects-SF) | Statistical analysis, time-series visualization, and sea-level prediction. | Python, Pandas, NumPy, Matplotlib |
 
-## 🛠️ Tech Stack
+[**Explore all my projects →**](https://github.com/soufianezekaoui?tab=repositories)
 
-```
-Frontend       →  HTML5 · CSS3 · Vanilla JavaScript · Bootstrap 5
-Icons          →  Font Awesome 6
-Fonts          →  Syne (headings) · DM Sans (body) — Google Fonts
-Email          →  EmailJS (contact form)
-Animations     →  CSS keyframes · IntersectionObserver API · jQuery
-Hosting        →  GitHub Pages
-```
+### Experience
 
----
+- **Full-Stack Developer Intern — Smart Holol** | Jul–Sep 2026
+- **Front-End Developer Intern — EHC Group** | Jul–Oct 2025
 
-## 📁 Project Structure
+### Certifications
 
-```
-my_soufianeze_portfolio/
-├── 📁 assets
-│   ├── 📁 img
-│   │   ├── 🖼️ Brands.jpg
-│   │   ├── 🖼️ Doc_page.jpg
-│   │   ├── 🖼️ Tech_doc_page.jpg
-│   │   ├── 🖼️ land_page.jpg
-│   │   ├── 🖼️ sf_avatar.png                     # Profile photo
-│   │   ├── 🖼️ sf_weather.jpg                    # Weather app screenshot
-│   │   ├── 🖼️ sfdemographi_ana.png
-│   │   ├── 🖼️ sfmed_vision.png
-│   │   ├── 🖼️ sfsea_level.png
-│   │   ├── 🖼️ sfsyndico_app.png
-│   │   └── 🖼️ sftime_series.png
-│   ├── 📕 ZEKAOUI_SOUFIANE_CV(En).pdf            # Resume (English)
-│   ├── 📕 ZEKAOUI_SOUFIANE_CV(Fr).pdf            # CV (Français)
-│   └── ⚙️ certifications.json                   # Cert data loaded dynamically
-├── 📁 css
-│   └── 🎨 styles.css                             # All custom styles + CSS variables
-├── 📁 js
-│   └── 📄 script.js                              # All interactions, animations, form, typing
-├── 📄 LICENSE
-├── 📝 README.md
-├── 🖼️ gif3.gif
-├── 🌐 google982f82206d09fe22.html                # Google Search Console verification
-├── 🌐 index.html                                 # Main HTML — all sections   
-├── 🖼️ preview.png
-├── 📄 robots.txt
-└── ⚙️ sitemap.xml
+- freeCodeCamp: Responsive Web Design
+- freeCodeCamp: JavaScript Algorithms and Data Structures
+- freeCodeCamp: Front End Development Libraries
+- freeCodeCamp: Data Analysis with Python
+- freeCodeCamp: Relational Database
+- freeCodeCamp: Machine Learning with Python
+- IBM / Coursera: Python for Data Science
+- IBM / Coursera: Getting Started with Git & GitHub
 
-*Generated by FileTree Pro Extension*
-```
+[**View my certifications →**](https://soufianezekaoui.github.io/my_soufianeze_portfolio/)
 
----
-
-## 🚀 Sections
-
-### 🏠 Hero
-Full-viewport landing with animated avatar ring, floating tech badges, typing effect, CTA buttons, and resume download row (EN / FR).
-
-### 💼 Experience
-Timeline of professional and volunteering experiences:
-- **EHC Group** — Front-End & IS Intern (React, TypeScript, Tailwind CSS) · Jul–Oct 2025
-- **Roof Library** — Head Librarian · Since 2024
-- **DigitalGov Event 1.0** — Event Organizer – Competition & Conference Cells · 2025-Present
-- **CODEX ENSAKH Club** — Sponsorship Cell Member · Oct 2025–Present
-
-### 📂 Projects
-7 projects with filter functionality:
-
-| Project                      | Category         | Stack |
-|------------------------------|------------------|-------------------------------------------------|
-| SyndicoApp                   | Full Stack       | Spring Boot, MySQL, Thymeleaf                   |
-| MedVisionPro                 | Data / ML        | Flask, Scikit-learn, Chart.js                   |
-| DemographicDataAnalyzer      | Data Viz         | Flask, Pandas, CSS Glassmorphism                |
-| Weather Forecast App         | Backend/Frontend | Java 17, Jakarta Servlets, OpenWeatherMap       |
-| Relational Database Projects | Backend          | PostgreSQL, SQL, Bash (5 projects / 5 branches) |
-| Time Series Visualizer       | Data             | Python, Pandas, Matplotlib, Seaborn             |
-| Sea Level Predictor          | Data Science     | Python, SciPy, Linear Regression                |
-
-### 👤 About / Skills
-Bio, tech stack chips (Frontend · Backend & Data · Tools & Methods), education cards, and stat counters.
-
-### 🏅 Certifications
-Auto-scrolling carousel loaded from `certifications.json`:
-- freeCodeCamp: Responsive Web Design, Data Analysis with Python, Relational Databases, JavaScript Algorithms & DS, Front-End Libraries
-- Coursera / IBM: Python for Data Science, Getting Started with Git & GitHub
-
-### 📬 Contact
-
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?logo=twitter&logoColor=white&style=for-the-badge)]()
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge)](https://www.instagram.com/soufianezekaoui?igsh=MWI0eHV0MDJqdHU4eA==)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/soufiane-zekaoui-445b1b352/)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:soufiane.zekaoui@gmail.com)
-
-Email, phone, location + working contact form powered by EmailJS.
-
----
-
-## ⚙️ Local Setup
-
-No build tools needed. Just clone and open:
-
-```bash
-git clone https://github.com/soufianezekaoui/my_soufianeze_portfolio.git
-cd my_soufianeze_portfolio
-# Open index.html in your browser
-```
-
-Or use a local server for best results (avoids AJAX issues with certifications.json):
-
-```bash
-# Python
-python -m http.server 3000
-
-# Node.js
-npx serve .
-```
-
-Then visit `http://localhost:3000`
-
----
-
-## 📄 Resume
-
-| Language    | Download                                                |
-|-------------|---------------------------------------------------------|
-| 🇬🇧 English  | [`resume_en.pdf`](./assets/ZEKAOUI_SOUFIANE_CV(En).pdf) |
-| 🇫🇷 Français | [`resume_fr.pdf`](./assets/ZEKAOUI_SOUFIANE_CV(Fr).pdf) |
-
----
-
-## 📊 GitHub Stats
+### GitHub Statistics
 
 <div align="center">
 
-![Soufiane's GitHub Stats](https://github-readme-stats.vercel.app/api?username=soufianezekaoui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=043382&icon_color=ffc107&text_color=ffffff)
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=soufianezekaoui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=043382&icon_color=ffc107&text_color=ffffff" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=soufianezekaoui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=043382&text_color=ffffff)
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soufianezekaoui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=043382&text_color=ffffff" />
 
 </div>
 
 ---
 
-## 📜 License
-
-This project is licensed under the [MIT License](./LICENSE).  
-Feel free to use it as inspiration — but please don't copy it wholesale. Build your own. 🙂
-
----
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=043382&height=100&section=footer&fontColor=ffffff" width="100%"/>
+**Let's connect and build something meaningful.**
 
-**Made with ❤️ by [Soufiane Zekaoui](https://github.com/soufianezekaoui) · Hosted on GitHub Pages**
+[Portfolio](https://soufianezekaoui.github.io/my_soufianeze_portfolio/) · [LinkedIn](https://www.linkedin.com/in/soufiane-zekaoui-445b1b352/) · [GitHub](https://github.com/soufianezekaoui) · [Email](mailto:soufiane.zekaoui@gmail.com)
 
-*"Never stop studying because life never stops teaching."*
+*“Never stop studying because life never stops teaching.”*
 
 </div>
