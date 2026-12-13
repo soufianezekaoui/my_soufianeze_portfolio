@@ -13,7 +13,7 @@ Management & Governance of Information Systems
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soufianezekaoui)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soufiane.zekaoui@gmail.com)
 
-**Open to PFE Opportunities · Software Engineering / Full-Stack Development · February 2027**
+**Open to PFE Opportunities · Software Engineering / ML Engineer / AI Engineer · February 2027**
 
 </div>
 
